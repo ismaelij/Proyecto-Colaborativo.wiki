@@ -1,5 +1,3 @@
-ÉTICA Y DEONTOLOGÍA PROFESIONAL - CASO PRÁCTICO:
-
 RESPUESTAS
 1) Si, se a cometido un delito. 
 2) En el ARTICULO 5° y 6° de la Ley 25.326 deja en claro que la situación aquí expresada no se a manejado debidamente.
